@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="stylesheet" href="nav/autoflex.css">
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        td{
+            text-align: center;
+        }
+        td,th,caption{
+            border: 1px solid red;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+     <header>
+        <nav>
+            <ul>
+                <li><a href="table.html" target="-blank">Table</a></li>
+                <li><a href="video.html" target="_blank">Video</a></li>
+                <li><a href="flex.html" target="_blank">Flex</a></li>
+                <li><a href="form.html" target="_blank">Form</a></li>
+                <li><a href="auto flex.html" target="_blank">Auto flex</a></li>
+            </ul>
+        </nav>
+    </header>
+    <table>
+        <caption>My friend collection</caption>
+        <thead>
+            <tr>
+                <th>
+                    First
+                </th>
+                <th>last</th>
+                <th>title</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Prionta</td>
+                <td>Ananaya</td>
+                <td>Saha</td>
+            </tr>
+            <tr>
+                <td>Ananaya</td>
+                <td>Prionta</td>
+                <td>Paul</td>
+            </tr>
+            <tr>
+                <td>Saha</td>
+                <td>Paul</td>
+                <td>Both</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <td colspan="3">Total friend:4</td>
+        </tfoot>
+    </table>
+</body>
+</html>

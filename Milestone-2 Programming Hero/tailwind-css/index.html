@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to tailwind css</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <h1 class="text-7xl">Intro to tailwind css</h1>
+    <h3 class="text-4xl">Exploring css via utility classs</h3>
+    <p class="underline">It is exciting</p>
+    <p class="underline bg-red-500">It is exciting</p>
+    <p class="underline bg-red-200">It is exciting</p>
+    <p class="text-center font-bold">I am exploring tailwind</p>
+
+    <section class="max-w-7xl mx-auto border">
+        <h3 class="border  mt-10 ">My section title </h3>
+        <h3 class="text-7xl">My section title 2</h3>
+        <p class="border py-12">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi id architecto doloribus voluptates, eligendi quis asperiores quas laboriosam, tempore numquam veniam, ipsum temporibus tenetur? Recusandae quo nesciunt cumque expedita facere beatae amet nisi quidem fugit! Quasi quis consequatur molestias obcaecati, eveniet illo a odit aperiam magni temporibus nihil sequi consequuntur.</p>
+    </section>
+
+    <section class="md:bg-red-500 lg:bg-green-200">
+        <h3 class="text-4xl">This is a responsive site</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Alias labore recusandae quos, reprehenderit corporis itaque voluptate est dolor animi inventore.</p>
+    </section>
+
+    <!-- flex layout -->
+
+    <section class="lg:flex">
+        <div class="w-96  h-32 text-3xl bg-purple-400 border-4 border-red-900">Item 1</div>
+        <div class="w-96  h-32 text-3xl bg-purple-400 border-4 border-red-900">Item 2</div>
+        <div class="w-96  h-32 text-3xl bg-purple-400 border-4 border-red-900">Item 3</div>
+        <div class="w-96  h-32 text-3xl bg-purple-400 border-4 border-red-900">Item 4</div>
+    </section>
+
+    <section class="flex justify-between">
+        <div class="w-24  h-24 text-3xl bg-purple-400 border-4 border-red-900">Item 11</div>
+        <div class="w-24  h-24 text-3xl bg-purple-400 border-4 border-red-900">Item 12</div>
+        <div class="w-24  h-24 text-3xl bg-purple-400 border-4 border-red-900">Item 13</div>
+    </section>
+
+    <!-- grid section  -->
+
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <div class="col-span-2 bg-pink-300 text-5xl">
+            box-1
+        </div>
+        <div class="bg-pink-300 text-5xl">
+            box-2
+        </div>
+        <div class="row-span-2 bg-pink-300 text-5xl">
+            box-3
+        </div>
+        <div class="bg-pink-300 text-5xl">
+            box-4
+        </div>
+        <div class="bg-pink-300 text-5xl">
+            box-5
+        </div>
+    </section>
+    <section>
+        <h3 class="p-4">some text</h3>
+    </section>
+</body>
+</html>

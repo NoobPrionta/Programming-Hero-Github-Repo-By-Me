@@ -1,0 +1,19 @@
+.width{
+    background-color: lightpink;
+}
+h2{
+    text-decoration: underline;
+}
+#first-vlog{
+    background-color: lightblue;
+    /* display: none; */
+    /* visibility:inherit; */
+}
+#First{
+    background-color: red;
+    margin: 100px;
+    padding: 20px;
+}
+.inline{
+    display: inline;
+}

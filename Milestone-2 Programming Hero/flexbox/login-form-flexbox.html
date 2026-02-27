@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      nav {
+        display: flex;
+        justify-content: space-between;
+      }
+      nav a {
+        text-decoration: none;
+      }
+      .form-section{
+        display: flex;
+        justify-content: center;
+        /* border: 4px solid yellow; */
+        align-items: center;
+        height:90vh;
+      }
+      .login-form{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 50%;
+        /* border: 1px solid red; */
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div>
+        <a href="">Facebook</a>
+        <a href="">Insta</a>
+        <a href="">Twitter</a>
+        <a href="">Linkein</a>
+        <a href="">Threads</a>
+      </div>
+      <div>
+        <a href="">Login</a>
+      </div>
+    </nav>
+    <section class="form-section">
+        <form action="" class="login-form">
+        <h3>Please login</h3>
+        <input type="email" placeholder="your e-mail" required>
+        <input type="password"placeholder="your password">
+        <input type="submit" value="login">
+    </form>
+    </section>
+  </body>
+</html>

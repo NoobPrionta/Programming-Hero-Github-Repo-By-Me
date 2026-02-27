@@ -1,0 +1,12 @@
+nav li{
+    margin: 0;
+    padding: 0;
+    /* display: inline; */
+}
+nav ul{
+    margin: 0;
+    padding: 0;
+}
+nav li:hover{
+    background-color: yellow;
+}

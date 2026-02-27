@@ -1,0 +1,7 @@
+.image{
+    background-image: url(hero-bg.png);
+    /* position: center; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}

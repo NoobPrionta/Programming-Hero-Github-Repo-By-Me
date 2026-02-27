@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .box{
+            width: 300px;
+            height: 300px;
+            border: 3px solid steelblue;
+        }
+        #box-1{
+            overflow: scroll;
+            overflow-x: hidden;
+        }
+        #box-2{
+            overflow: scroll;
+            overflow-x: hidden;
+        }
+        .ellipsis{
+            width: 300px;
+            border: 1px solid steelblue;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <p title="Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid, debitis." class="ellipsis">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid, debitis.</p>
+    </header>
+    <section>
+        <div id="box-1" class="box">
+            <h3>My Text Box 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque obcaecati magni doloribus aliquam. Harum, error! Dolore esse delectus libero fugiat?Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aperiam molestias harum, eaque dolorem corrupti aut sapiente sunt ipsa facilis dolore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum sunt mollitia odit! Officiis, ducimus. Fugiat quod ratione modi eveniet consectetur unde debitis hic nobis ducimus repellendus, maxime numquam accusamus molestiae assumenda quia nemo officiis ea eius rem, eos corporis excepturi, sunt rerum sit! Asperiores, iure? Amet, aut, consectetur consequuntur excepturi inventore dolorem perspiciatis qui accusamus repellendus deleniti similique delectus perferendis deserunt quam quidem dolore rem a placeat dignissimos. Repudiandae, saepe et id quasi laudantium ducimus quisquam officiis praesentium eum nam sunt suscipit dolor exercitationem cupiditate nobis dolorum quod distinctio atque nesciunt? Magnam modi officiis perspiciatis dolorem cupiditate laborum, adipisci distinctio nam ducimus numquam in, alias sapiente sint esse pariatur natus doloremque hic minus recusandae! Quidem eos magni dicta consequuntur nobis perferendis laborum, impedit vel hic accusantium ipsam ipsum suscipit, reprehenderit, debitis saepe! Sequi nobis sunt, at porro animi error nostrum dolor illo delectus a itaque doloribus, cupiditate laudantium aliquam temporibus qui ut repudiandae quam necessitatibus facilis eveniet ducimus, sint aspernatur alias. Fuga vel cum unde eos nobis et nisi vero, laboriosam nesciunt est ratione rerum possimus amet voluptatem sunt quo qui! Quis fuga similique nisi consequuntur a nam incidunt officiis fugit itaque dicta at recusandae eaque, vitae enim iste temporibus.</p>
+        </div>
+        <div id="box-2" class="box">
+            <h3>My Text Box 2</h3>
+            <p>In, magni. Quas illum itaque sint et esse, excepturi accusamus delectus praesentium tenetur dicta saepe aut voluptatum amet nulla voluptatem. Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde dignissimos consectetur sequi dolore voluptatibus obcaecati officiis facilis animi repellendus sapiente? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi accusantium excepturi ab! Animi cum est, tempora veritatis praesentium ea mollitia consectetur repellat accusamus vero nesciunt, veniam velit magnam, labore deserunt. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, perspiciatis deleniti. Velit ipsum quod sequi assumenda distinctio natus libero laudantium id optio mollitia qui earum suscipit veniam labore aperiam a minima, asperiores animi ea culpa, harum obcaecati. Quae vitae deserunt iure dicta, at consectetur corporis exercitationem, facere laborum suscipit, error reprehenderit aperiam placeat sit tenetur odio eos. A saepe tempore aliquam assumenda error, est accusamus minus nobis rerum voluptates, dolorum quidem sunt molestias perferendis libero nesciunt placeat recusandae hic! Sequi quasi consequatur, fuga eaque iste hic. Illum qui laborum natus, optio recusandae sed facere iure vero cupiditate quos repellendus ullam ipsum obcaecati, facilis quas provident ut unde dignissimos eius voluptas nobis blanditiis quod. Ratione inventore, quos, sint aut eius, impedit expedita illum assumenda magni facere porro doloremque quidem obcaecati incidunt exercitationem nemo quam similique iste id beatae ex? Odit recusandae laborum deserunt? Quibusdam, sapiente eius distinctio voluptates itaque animi earum similique voluptate saepe ex architecto necessitatibus atque officia ut odit. Ad illo odit sint distinctio laudantium cum ratione consectetur voluptate, illum minus earum, fuga tenetur fugiat consequatur? Perspiciatis nesciunt, iusto veniam necessitatibus officia laborum nihil eligendi blanditiis facere ratione assumenda provident eaque tempore ea repudiandae rem explicabo minima corporis quos?</p>
+        </div>
+    </section>
+</body>
+</html>

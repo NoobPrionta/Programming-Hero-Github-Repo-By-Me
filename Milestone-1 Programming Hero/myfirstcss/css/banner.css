@@ -1,0 +1,13 @@
+.header{
+    color: white;
+    height: 500px;
+    width: auto;
+    background-color: lightblue;
+    /* background-image: url('Screenshot\ 2025-12-15\ 202956.png'); */
+    background-image: url('../quiz.png');
+}
+.border{
+    border: 20px solid yellow;
+    color: black;
+    
+}
